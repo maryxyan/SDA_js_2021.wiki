@@ -1,5 +1,8 @@
 Welcome to the SDA_js_2021 wiki!
 
+**GITHUB**
+Steps for commit and push
+
 **Prerequisites**
 -
 -
