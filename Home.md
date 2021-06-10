@@ -2,6 +2,8 @@ Welcome to the SDA_js_2021 wiki!
 
 **GITHUB**
 Steps for commit and push
+https://github.com/git-guides/git-pull
+
 
 **Prerequisites**
 -
